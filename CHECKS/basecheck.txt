@@ -1,5 +1,0 @@
-bc3a8e6c55485bd50d663c188e8cead40cfeb098b5bbcfa70e394d7eda09589c  C:\jlisp\JLSP.fas
-ab1b9be32992979a8aacc8a21af1f86cf69897e0478f8df9985d3259f7bd6b4e  C:\jlisp\menu.bak.cui
-b90d543cf716fe2f76ec8881b7e6e7b3a0a2cae26c007937de5ced38ad5ebbdf  C:\jlisp\MENU.cui.mnu
-dd9d918e6e75b35f9b4742880058dec7d6a1d06c20bd9de4f73b9256405d871c  C:\jlisp\MENU.cuix
-6bca934a2c43c8f2203200293c89ef90cc7a5e58f2d205207b107c2c5aea2265  C:\jlisp\MENU.zip

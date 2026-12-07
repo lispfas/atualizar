@@ -1,3 +1,0 @@
-https://github.com/lispfas/atualizar/tree/main/ZIPS/GEO/autoupdate.zip.001
-https://github.com/lispfas/atualizar/tree/main/ZIPS/GEO/autoupdate.zip.002
-https://github.com/lispfas/atualizar/tree/main/ZIPS/GEO/autoupdate.zip.003

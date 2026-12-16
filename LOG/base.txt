@@ -1,0 +1,6 @@
+https://github.com/lispfas/atualizar/tree/main/ZIPS/BASE/jlisp.zip.001
+https://github.com/lispfas/atualizar/tree/main/ZIPS/BASE/jlisp.zip.002
+https://github.com/lispfas/atualizar/tree/main/ZIPS/BASE/jlisp.zip.003
+https://github.com/lispfas/atualizar/tree/main/ZIPS/BASE/jlisp.zip.004
+https://github.com/lispfas/atualizar/tree/main/ZIPS/BASE/jlisp.zip.005
+https://github.com/lispfas/atualizar/tree/main/ZIPS/BASE/jlisp.zip.006

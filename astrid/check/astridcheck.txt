@@ -1,0 +1,3 @@
+81cb945f61f0e9bd1d7200b7db1bbd717e747f2f09b53b48d2c78b614d4829c1  C:\FIX\astrid\astrid\wpy\cifrado\Astrid_Sig.dat
+496bdb0d3e77347950dcdbc032c80c49413b888826def1b2463fb9b3b1282c07  C:\FIX\astrid\astrid\wpy\cifrado\astrid_layout.dat
+691a176cc04ae4b6546d28f071a1940651dac4fbb3a7d4200c5c347668db700a  C:\FIX\astrid\astrid\wpy\cifrado\relatorio_prada.dat
